@@ -1,0 +1,25 @@
+# Datasets (downloaded via scripts)
+experiments/*/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# C++ build artifacts
+*.exe
+*.out
+*.o
+*.obj
+experiments/*/cpp/build/
+
+# Rust build artifacts
+target/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
