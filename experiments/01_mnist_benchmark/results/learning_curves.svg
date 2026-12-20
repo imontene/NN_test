@@ -1,57 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background:#ffffff;">
-<rect width="860" height="360" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
-<text x="24" y="32" font-size="17" font-weight="700" fill="#111827">Verificación de Equivalencia Matemática: Convergencia Python vs C++ vs Rust</text>
-<text x="24" y="50" font-size="11.5" fill="#6b7280">Las tres curvas se superponen casi exactamente, validando la igualdad del algoritmo</text>
-<text x="234.0" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Pérdida (Cross-Entropy Loss)</text>
-<rect x="64" y="90" width="340" height="200" fill="#f9fafb" stroke="#d1d5db"/>
-<line x1="64" y1="290.0" x2="404" y2="290.0" stroke="#e5e7eb"/>
-<text x="56" y="294.0" text-anchor="end" font-size="11" fill="#6b7280">0.00</text>
-<line x1="64" y1="240.0" x2="404" y2="240.0" stroke="#e5e7eb"/>
-<text x="56" y="244.0" text-anchor="end" font-size="11" fill="#6b7280">0.07</text>
-<line x1="64" y1="190.0" x2="404" y2="190.0" stroke="#e5e7eb"/>
-<text x="56" y="194.0" text-anchor="end" font-size="11" fill="#6b7280">0.14</text>
-<line x1="64" y1="140.0" x2="404" y2="140.0" stroke="#e5e7eb"/>
-<text x="56" y="144.0" text-anchor="end" font-size="11" fill="#6b7280">0.21</text>
-<line x1="64" y1="90.0" x2="404" y2="90.0" stroke="#e5e7eb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="365" viewBox="0 0 880 365" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background:#ffffff;">
+<rect width="880" height="365" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#111827">Verificación de Equivalencia Matemática: Python vs C++ vs Rust vs ASM x86-64 SSE</text>
+<text x="24" y="50" font-size="11.5" fill="#6b7280">Las cuatro implementaciones convergen sobre la misma trayectoria (97.40%–97.69% en test tras 5 épocas)</text>
+<text x="236.5" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Pérdida (Cross-Entropy Loss)</text>
+<rect x="64" y="90" width="345" height="205" fill="#f9fafb" stroke="#d1d5db"/>
+<line x1="64" y1="295.0" x2="409" y2="295.0" stroke="#e5e7eb"/>
+<text x="56" y="299.0" text-anchor="end" font-size="11" fill="#6b7280">0.00</text>
+<line x1="64" y1="243.8" x2="409" y2="243.8" stroke="#e5e7eb"/>
+<text x="56" y="247.8" text-anchor="end" font-size="11" fill="#6b7280">0.07</text>
+<line x1="64" y1="192.5" x2="409" y2="192.5" stroke="#e5e7eb"/>
+<text x="56" y="196.5" text-anchor="end" font-size="11" fill="#6b7280">0.14</text>
+<line x1="64" y1="141.2" x2="409" y2="141.2" stroke="#e5e7eb"/>
+<text x="56" y="145.2" text-anchor="end" font-size="11" fill="#6b7280">0.21</text>
+<line x1="64" y1="90.0" x2="409" y2="90.0" stroke="#e5e7eb"/>
 <text x="56" y="94.0" text-anchor="end" font-size="11" fill="#6b7280">0.28</text>
-<text x="64.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">1</text>
-<text x="149.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">2</text>
-<text x="234.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">3</text>
-<text x="319.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">4</text>
-<text x="404.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">5</text>
-<text x="234.0" y="326" text-anchor="middle" font-size="11.5" fill="#4b5563">Época</text>
-<polyline fill="none" stroke="#3776AB" stroke-width="2.4" points="64.0,108.2 149.0,208.6 234.0,230.4 319.0,243.2 404.0,253.3"/>
-<polyline fill="none" stroke="#00599C" stroke-width="2.4" stroke-dasharray="6,3" points="64.0,193.1 149.0,223.7 234.0,221.0 319.0,227.7 404.0,232.9"/>
-<polyline fill="none" stroke="#CE422B" stroke-width="2.4" stroke-dasharray="2,3" points="64.0,186.6 149.0,213.9 234.0,224.9 319.0,220.9 404.0,227.2"/>
-<line x1="244" y1="108" x2="266" y2="108" stroke="#3776AB" stroke-width="2.5"/>
-<text x="272" y="112" font-size="11" fill="#374151">Train Loss (Py/C++/Rs)</text>
-<line x1="244" y1="126" x2="266" y2="126" stroke="#CE422B" stroke-width="2.5" stroke-dasharray="4,2"/>
-<text x="272" y="130" font-size="11" fill="#374151">Test Loss (Py/C++/Rs)</text>
-<text x="650.0" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Precisión en Test (Accuracy %)</text>
-<rect x="480" y="90" width="340" height="200" fill="#f9fafb" stroke="#d1d5db"/>
-<line x1="480" y1="290.0" x2="820" y2="290.0" stroke="#e5e7eb"/>
-<text x="472" y="294.0" text-anchor="end" font-size="11" fill="#6b7280">94.4%</text>
-<line x1="480" y1="240.0" x2="820" y2="240.0" stroke="#e5e7eb"/>
-<text x="472" y="244.0" text-anchor="end" font-size="11" fill="#6b7280">95.8%</text>
-<line x1="480" y1="190.0" x2="820" y2="190.0" stroke="#e5e7eb"/>
-<text x="472" y="194.0" text-anchor="end" font-size="11" fill="#6b7280">97.2%</text>
-<line x1="480" y1="140.0" x2="820" y2="140.0" stroke="#e5e7eb"/>
-<text x="472" y="144.0" text-anchor="end" font-size="11" fill="#6b7280">98.6%</text>
-<line x1="480" y1="90.0" x2="820" y2="90.0" stroke="#e5e7eb"/>
-<text x="472" y="94.0" text-anchor="end" font-size="11" fill="#6b7280">100.0%</text>
-<text x="480.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">1</text>
-<text x="565.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">2</text>
-<text x="650.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">3</text>
-<text x="735.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">4</text>
-<text x="820.0" y="308" text-anchor="middle" font-size="11" fill="#6b7280">5</text>
-<text x="650.0" y="326" text-anchor="middle" font-size="11.5" fill="#4b5563">Época</text>
-<polyline fill="none" stroke="#3776AB" stroke-width="2.4" points="480.0,236.6 565.0,193.2 650.0,190.7 735.0,178.6 820.0,172.2"/>
-<polyline fill="none" stroke="#00599C" stroke-width="2.4" stroke-dasharray="7,4" points="480.0,250.9 565.0,211.4 650.0,191.8 735.0,191.1 820.0,182.5"/>
-<polyline fill="none" stroke="#CE422B" stroke-width="2.4" stroke-dasharray="2,4" points="480.0,250.9 565.0,211.4 650.0,191.8 735.0,191.1 820.0,182.5"/>
-<line x1="675" y1="240" x2="697" y2="240" stroke="#3776AB" stroke-width="2.5"/>
-<text x="703" y="244" font-size="11" fill="#374151">Python (NumPy)</text>
-<line x1="675" y1="258" x2="697" y2="258" stroke="#00599C" stroke-width="2.5" stroke-dasharray="7,4"/>
-<text x="703" y="262" font-size="11" fill="#374151">C++17</text>
-<line x1="675" y1="276" x2="697" y2="276" stroke="#CE422B" stroke-width="2.5" stroke-dasharray="2,4"/>
-<text x="703" y="280" font-size="11" fill="#374151">Rust</text>
+<text x="64.0" y="313" text-anchor="middle" font-size="11" fill="#6b7280">1</text>
+<text x="150.2" y="313" text-anchor="middle" font-size="11" fill="#6b7280">2</text>
+<text x="236.5" y="313" text-anchor="middle" font-size="11" fill="#6b7280">3</text>
+<text x="322.8" y="313" text-anchor="middle" font-size="11" fill="#6b7280">4</text>
+<text x="409.0" y="313" text-anchor="middle" font-size="11" fill="#6b7280">5</text>
+<text x="236.5" y="331" text-anchor="middle" font-size="11.5" fill="#4b5563">Época</text>
+<polyline fill="none" stroke="#3776AB" stroke-width="2.3" points="64.0,112.0 150.2,213.0 236.5,235.0 322.8,247.9 409.0,258.1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.3" stroke-dasharray="6,3" points="64.0,111.8 150.2,213.5 236.5,235.5 322.8,247.0 409.0,257.8"/>
+<polyline fill="none" stroke="#00599C" stroke-width="2.3" stroke-dasharray="6,3" points="64.0,197.4 150.2,228.2 236.5,225.5 322.8,232.3 409.0,237.6"/>
+<polyline fill="none" stroke="#CE422B" stroke-width="2.3" stroke-dasharray="2,3" points="64.0,190.9 150.2,218.4 236.5,229.5 322.8,225.4 409.0,231.8"/>
+<line x1="214" y1="108" x2="236" y2="108" stroke="#3776AB" stroke-width="2.4"/>
+<text x="242" y="112" font-size="11" fill="#374151">Train Loss (4 lenguajes)</text>
+<line x1="214" y1="126" x2="236" y2="126" stroke="#CE422B" stroke-width="2.4" stroke-dasharray="4,2"/>
+<text x="242" y="130" font-size="11" fill="#374151">Test Loss (4 lenguajes)</text>
+<text x="662.5" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Precisión en Test (Accuracy %)</text>
+<rect x="490" y="90" width="345" height="205" fill="#f9fafb" stroke="#d1d5db"/>
+<line x1="490" y1="295.0" x2="835" y2="295.0" stroke="#e5e7eb"/>
+<text x="482" y="299.0" text-anchor="end" font-size="11" fill="#6b7280">94.0%</text>
+<line x1="490" y1="243.8" x2="835" y2="243.8" stroke="#e5e7eb"/>
+<text x="482" y="247.8" text-anchor="end" font-size="11" fill="#6b7280">95.5%</text>
+<line x1="490" y1="192.5" x2="835" y2="192.5" stroke="#e5e7eb"/>
+<text x="482" y="196.5" text-anchor="end" font-size="11" fill="#6b7280">97.0%</text>
+<line x1="490" y1="141.2" x2="835" y2="141.2" stroke="#e5e7eb"/>
+<text x="482" y="145.2" text-anchor="end" font-size="11" fill="#6b7280">98.5%</text>
+<line x1="490" y1="90.0" x2="835" y2="90.0" stroke="#e5e7eb"/>
+<text x="482" y="94.0" text-anchor="end" font-size="11" fill="#6b7280">100.0%</text>
+<text x="490.0" y="313" text-anchor="middle" font-size="11" fill="#6b7280">1</text>
+<text x="576.2" y="313" text-anchor="middle" font-size="11" fill="#6b7280">2</text>
+<text x="662.5" y="313" text-anchor="middle" font-size="11" fill="#6b7280">3</text>
+<text x="748.8" y="313" text-anchor="middle" font-size="11" fill="#6b7280">4</text>
+<text x="835.0" y="313" text-anchor="middle" font-size="11" fill="#6b7280">5</text>
+<text x="662.5" y="331" text-anchor="middle" font-size="11.5" fill="#4b5563">Época</text>
+<polyline fill="none" stroke="#3776AB" stroke-width="2.3" points="490.0,230.3 576.2,188.8 662.5,186.4 748.8,174.8 835.0,168.7"/>
+<polyline fill="none" stroke="#00599C" stroke-width="2.3" stroke-dasharray="7,4" points="490.0,243.9 576.2,206.1 662.5,187.4 748.8,186.7 835.0,178.5"/>
+<polyline fill="none" stroke="#CE422B" stroke-width="2.3" stroke-dasharray="2,4" points="490.0,243.9 576.2,206.1 662.5,187.4 748.8,186.7 835.0,178.5"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.3" stroke-dasharray="5,3" points="490.0,236.8 576.2,196.2 662.5,176.2 748.8,177.9 835.0,174.8"/>
+<line x1="675" y1="222" x2="697" y2="222" stroke="#3776AB" stroke-width="2.4"/>
+<text x="703" y="226" font-size="11" fill="#374151">Python (NumPy)</text>
+<line x1="675" y1="240" x2="697" y2="240" stroke="#00599C" stroke-width="2.4" stroke-dasharray="7,4"/>
+<text x="703" y="244" font-size="11" fill="#374151">C++17</text>
+<line x1="675" y1="258" x2="697" y2="258" stroke="#CE422B" stroke-width="2.4" stroke-dasharray="2,4"/>
+<text x="703" y="262" font-size="11" fill="#374151">Rust</text>
+<line x1="675" y1="276" x2="697" y2="276" stroke="#059669" stroke-width="2.4" stroke-dasharray="5,3"/>
+<text x="703" y="280" font-size="11" fill="#374151">ASM x86-64 SSE</text>
 </svg>

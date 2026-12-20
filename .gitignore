@@ -8,12 +8,13 @@ __pycache__/
 .venv/
 venv/
 
-# C++ build artifacts
+# C++ / ASM build artifacts
 *.exe
 *.out
 *.o
 *.obj
 experiments/*/cpp/build/
+experiments/*/asm/build/
 
 # Rust build artifacts
 target/
