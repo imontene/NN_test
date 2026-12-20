@@ -1,17 +1,25 @@
 # NN_test — Experimentos Básicos de Redes Neuronales
 
-Repositorio personal de experimentos prácticos y benchmarks de redes neuronales implementadas desde cero.
+Repositorio personal de experimentos prácticos y benchmarks de redes neuronales implementadas **desde cero** (sin PyTorch ni TensorFlow), comparando rendimiento y equivalencia numérica en **Python**, **C++17**, **Rust** y **ASM x86-64 SSE**.
 
 ## Estructura del Repositorio
 
 ```text
 NN_test/
 └── experiments/
-    └── 01_mnist_benchmark/    # MLP para reconocimiento de dígitos MNIST en Python, C++, Rust y ASM x86-64 SSE
+    ├── 01_mnist_benchmark/          # Fase 0: MLP denso en MNIST
+    ├── 02_fashion_mnist_cnn/        # Fase 1: CNN (Conv2D + MaxPool) en Fashion-MNIST
+    ├── 03_char_transformer/         # Fase 2 (próxima): Mini-Transformer de caracteres (Don Quijote)
+    ├── 04_timeseries_gru/           # Fase 3 (próxima): Red Recurrente GRU en series temporales
+    └── 05_denoising_autoencoder/    # Fase 4 (próxima): Autoencoder Denoising (no supervisado)
 ```
 
-## Índice de Experimentos
+## Plan de Fases y Experimentos
 
-| # | Experimento | Descripción | Lenguajes | Informe |
-|---|---|---|---|---|
-| 01 | [MNIST MLP Benchmark](experiments/01_mnist_benchmark/README.md) | Diseño de una red neuronal MLP (`784 → 128 → 64 → 10`) entrenada desde cero en MNIST, comparando tiempos de entrenamiento e inferencia. | Python (NumPy + Puro), C++17, Rust, ASM x86-64 SSE | [Ver informe completo](experiments/01_mnist_benchmark/REPORT.md) |
+| # | Fase | Experimento | Arquitectura / Patrón | Lenguajes | Estado | Informe |
+|---|---|---|---|---|---|---|
+| 01 | Base | [MNIST MLP Benchmark](experiments/01_mnist_benchmark/README.md) | MLP (`784→128→64→10`), GEMM denso | Python, C++17, Rust, ASM x86-64 SSE | Completado | [Ver informe](experiments/01_mnist_benchmark/REPORT.md) |
+| 02 | Fase 1 | [Fashion-MNIST CNN](experiments/02_fashion_mnist_cnn/README.md) | CNN (`Conv 5×5 → Pool → Conv 3×3 → Pool → FC`), `im2col`/`col2im` + `MaxPool2D` | Python, C++17, Rust, ASM x86-64 SSE | Completado | [Ver informe](experiments/02_fashion_mnist_cnn/REPORT.md) |
+| 03 | Fase 2 | Mini-Transformer de caracteres | `Embedding → 2×(LayerNorm + Multi-Head Attention + GELU MLP)`, generación autoregresiva | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
+| 04 | Fase 3 | GRU en Series Temporales | `GRU(64) → Dense(1)` con BPTT secuencial paso a paso | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
+| 05 | Fase 4 | Autoencoder Denoising | `784→128→32→128→784` (MSE), reconstrucción visual sin supervisión | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
