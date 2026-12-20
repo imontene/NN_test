@@ -1,0 +1,495 @@
+{
+  "hardware": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "cpu_count_logical": 2,
+    "python_version": "3.12.6",
+    "cpu_name": "Intel(R) Core(TM)2 Duo CPU     T6670  @ 2.20GHz",
+    "ram_gb": "7,84"
+  },
+  "toolchains": {
+    "python": "3.12.6",
+    "gcc": "gcc.exe (Rev7, Built by MSYS2 project) 16.2.0",
+    "g++": "g++.exe (Rev7, Built by MSYS2 project) 16.2.0",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25) (Rev1, Built by MSYS2 project)",
+    "asm": "GNU Assembler (MSYS2 binutils 2.47) + gcc 16.2.0 (x86-64 SSE)",
+    "cpp_compile_time_s": 28.54761849998613,
+    "asm_compile_time_s": 14.596317000017734,
+    "rust_compile_time_s": 19.72782850000658
+  },
+  "config": {
+    "dataset": "Don Quijote de la Mancha (Miguel de Cervantes, 200,000 caracteres: 180k train / 20k val)",
+    "vocab_size": 65,
+    "architecture": "Token+Pos Embedding -> 2x(Pre-LN + 4-Head Causal Self-Attention + GELU FFN 64->256->64) -> LN -> LM Head",
+    "parameters": 112577,
+    "steps": 150,
+    "batch_size": 16,
+    "context_len": 64,
+    "lr": 0.003,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "gen_tokens": 256,
+    "multi_threads": 2
+  },
+  "equivalence": {
+    "val_loss_spread": 1.5480000000067662e-05
+  },
+  "runs": {
+    "asm_1t": {
+      "language": "ASM (x86-64 SSE)",
+      "runtime": "x86-64 SSE ASM (GAS) + C11 harness (1T)",
+      "threads": 1,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0033151,
+      "init_time_s": 0.1044227,
+      "total_train_time_s": 72.7339848,
+      "total_eval_time_s": 15.3179177,
+      "train_tokens_per_sec": 2111.8050994,
+      "gen_tokens": 256,
+      "gen_time_s": 3.0893202,
+      "gen_tokens_per_sec": 82.86612699,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26230547,
+      "final_val_loss": 2.29214518,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186659,
+          "val_loss": 2.46983976,
+          "elapsed_train_s": 14.6188321
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633278,
+          "val_loss": 2.3709562,
+          "elapsed_train_s": 28.7060649
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639772,
+          "val_loss": 2.32971306,
+          "elapsed_train_s": 42.8919406
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28546758,
+          "val_loss": 2.30300899,
+          "elapsed_train_s": 57.1255263
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26230547,
+          "val_loss": 2.29214518,
+          "elapsed_train_s": 72.7339848
+        }
+      ]
+    },
+    "cpp_1t": {
+      "language": "C++17",
+      "runtime": "GCC C++17 (single-thread)",
+      "threads": 1,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0028746,
+      "init_time_s": 0.0652949,
+      "total_train_time_s": 98.8912925,
+      "total_eval_time_s": 19.1954563,
+      "train_tokens_per_sec": 1553.22067411,
+      "gen_tokens": 256,
+      "gen_time_s": 10.4209802,
+      "gen_tokens_per_sec": 24.56582731,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26232808,
+      "final_val_loss": 2.29216066,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186917,
+          "val_loss": 2.46984404,
+          "elapsed_train_s": 15.8328433
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633034,
+          "val_loss": 2.37095387,
+          "elapsed_train_s": 32.3093786
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639965,
+          "val_loss": 2.32971693,
+          "elapsed_train_s": 54.0005204
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28547526,
+          "val_loss": 2.30301738,
+          "elapsed_train_s": 75.2406706
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26232808,
+          "val_loss": 2.29216066,
+          "elapsed_train_s": 98.8912925
+        }
+      ]
+    },
+    "rust_1t": {
+      "language": "Rust",
+      "runtime": "Rust 2021 (single-thread)",
+      "threads": 1,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0055749,
+      "init_time_s": 0.0402342,
+      "total_train_time_s": 95.6619759,
+      "total_eval_time_s": 18.2365659,
+      "train_tokens_per_sec": 1605.65364195,
+      "gen_tokens": 256,
+      "gen_time_s": 2.9286605,
+      "gen_tokens_per_sec": 87.41197554,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26232808,
+      "final_val_loss": 2.29216066,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186917,
+          "val_loss": 2.46984404,
+          "elapsed_train_s": 21.8332908
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633034,
+          "val_loss": 2.37095387,
+          "elapsed_train_s": 44.2623535
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639965,
+          "val_loss": 2.32971693,
+          "elapsed_train_s": 62.7133714
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28547526,
+          "val_loss": 2.30301738,
+          "elapsed_train_s": 80.3849534
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26232808,
+          "val_loss": 2.29216066,
+          "elapsed_train_s": 95.6619759
+        }
+      ]
+    },
+    "python_1t": {
+      "language": "Python (NumPy)",
+      "runtime": "CPython 3.12.6 + NumPy 2.1.1",
+      "threads": 1,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0033715000026859343,
+      "init_time_s": 0.7126197000034153,
+      "total_train_time_s": 65.6695344997861,
+      "total_eval_time_s": 18.078842899994925,
+      "train_tokens_per_sec": 2338.9841449310156,
+      "gen_tokens": 256,
+      "gen_time_s": 3.3180117000010796,
+      "gen_tokens_per_sec": 77.15464053364148,
+      "initial_val_loss": 4.191025227308273,
+      "final_train_loss": 2.2623252868652344,
+      "final_val_loss": 2.2921600341796875,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.571868896484375,
+          "val_loss": 2.469843626022339,
+          "elapsed_train_s": 13.628414800012251
+        },
+        {
+          "step": 60,
+          "train_loss": 2.4163308143615723,
+          "val_loss": 2.370954245328903,
+          "elapsed_train_s": 26.6328693999385
+        },
+        {
+          "step": 90,
+          "train_loss": 2.316399574279785,
+          "val_loss": 2.329716295003891,
+          "elapsed_train_s": 39.13635789992986
+        },
+        {
+          "step": 120,
+          "train_loss": 2.2854747772216797,
+          "val_loss": 2.303016647696495,
+          "elapsed_train_s": 52.13395669980673
+        },
+        {
+          "step": 150,
+          "train_loss": 2.2623252868652344,
+          "val_loss": 2.2921600341796875,
+          "elapsed_train_s": 65.6695344997861
+        }
+      ]
+    },
+    "asm_2t": {
+      "language": "ASM (x86-64 SSE)",
+      "runtime": "x86-64 SSE ASM (GAS) + C11 harness (OpenMP 2T)",
+      "threads": 2,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0018474,
+      "init_time_s": 0.0525028,
+      "total_train_time_s": 39.4929012,
+      "total_eval_time_s": 8.0803199,
+      "train_tokens_per_sec": 3889.30656733,
+      "gen_tokens": 256,
+      "gen_time_s": 3.2203836,
+      "gen_tokens_per_sec": 79.49363548,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26230547,
+      "final_val_loss": 2.29214518,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186659,
+          "val_loss": 2.46983976,
+          "elapsed_train_s": 9.5449112
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633278,
+          "val_loss": 2.3709562,
+          "elapsed_train_s": 16.6922239
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639772,
+          "val_loss": 2.32971306,
+          "elapsed_train_s": 24.163254
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28546758,
+          "val_loss": 2.30300899,
+          "elapsed_train_s": 31.9646746
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26230547,
+          "val_loss": 2.29214518,
+          "elapsed_train_s": 39.4929012
+        }
+      ]
+    },
+    "cpp_2t": {
+      "language": "C++17",
+      "runtime": "GCC C++17 (OpenMP)",
+      "threads": 2,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0016883,
+      "init_time_s": 0.0529017,
+      "total_train_time_s": 58.184728,
+      "total_eval_time_s": 10.8414364,
+      "train_tokens_per_sec": 2639.8679736,
+      "gen_tokens": 256,
+      "gen_time_s": 3.1967219,
+      "gen_tokens_per_sec": 80.08203654,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26232808,
+      "final_val_loss": 2.29216066,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186917,
+          "val_loss": 2.46984404,
+          "elapsed_train_s": 12.1213295
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633034,
+          "val_loss": 2.37095387,
+          "elapsed_train_s": 23.5257601
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639965,
+          "val_loss": 2.32971693,
+          "elapsed_train_s": 35.3724078
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28547526,
+          "val_loss": 2.30301738,
+          "elapsed_train_s": 46.5807371
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26232808,
+          "val_loss": 2.29216066,
+          "elapsed_train_s": 58.184728
+        }
+      ]
+    },
+    "rust_2t": {
+      "language": "Rust",
+      "runtime": "Rust 2021 (std::thread::scope)",
+      "threads": 2,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.0013678,
+      "init_time_s": 0.0287224,
+      "total_train_time_s": 65.5097348,
+      "total_eval_time_s": 13.2997899,
+      "train_tokens_per_sec": 2344.68969336,
+      "gen_tokens": 256,
+      "gen_time_s": 3.5004438,
+      "gen_tokens_per_sec": 73.1335838,
+      "initial_val_loss": 4.19102524,
+      "final_train_loss": 2.26232808,
+      "final_val_loss": 2.29216066,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.57186917,
+          "val_loss": 2.46984404,
+          "elapsed_train_s": 13.0953547
+        },
+        {
+          "step": 60,
+          "train_loss": 2.41633034,
+          "val_loss": 2.37095387,
+          "elapsed_train_s": 26.2899137
+        },
+        {
+          "step": 90,
+          "train_loss": 2.31639965,
+          "val_loss": 2.32971693,
+          "elapsed_train_s": 39.3736529
+        },
+        {
+          "step": 120,
+          "train_loss": 2.28547526,
+          "val_loss": 2.30301738,
+          "elapsed_train_s": 52.4879074
+        },
+        {
+          "step": 150,
+          "train_loss": 2.26232808,
+          "val_loss": 2.29216066,
+          "elapsed_train_s": 65.5097348
+        }
+      ]
+    },
+    "python_2t": {
+      "language": "Python (NumPy)",
+      "runtime": "CPython 3.12.6 + NumPy 2.1.1",
+      "threads": 2,
+      "vocab_size": 65,
+      "parameters": 112577,
+      "steps": 150,
+      "batch_size": 16,
+      "context_len": 64,
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "load_time_s": 0.003497199999401346,
+      "init_time_s": 1.1541059000010137,
+      "total_train_time_s": 67.63781699995161,
+      "total_eval_time_s": 18.046445499989204,
+      "train_tokens_per_sec": 2270.9189446505925,
+      "gen_tokens": 256,
+      "gen_time_s": 3.8374455999874044,
+      "gen_tokens_per_sec": 66.71104340888644,
+      "initial_val_loss": 4.191025227308273,
+      "final_train_loss": 2.2623226642608643,
+      "final_val_loss": 2.2921566665172577,
+      "generated_sample": "En un lugar de la Mancha, de cuyo nombrencabie demanel co citaleliempa poncurtarauinde s mada que stencpia l ca demo des so, y, loronda ho, engala es praraso selecos la era quela ues ento e pia síalun ta cio co larantonten pisuas a eno y dela l mandecacharasto lln sase micelastana ramla lla dege",
+      "history": [
+        {
+          "step": 30,
+          "train_loss": 2.571868896484375,
+          "val_loss": 2.4698432981967926,
+          "elapsed_train_s": 13.856235599989304
+        },
+        {
+          "step": 60,
+          "train_loss": 2.4163308143615723,
+          "val_loss": 2.3709543347358704,
+          "elapsed_train_s": 27.22379229986109
+        },
+        {
+          "step": 90,
+          "train_loss": 2.316399335861206,
+          "val_loss": 2.3297161012887955,
+          "elapsed_train_s": 40.79055949990288
+        },
+        {
+          "step": 120,
+          "train_loss": 2.2854738235473633,
+          "val_loss": 2.30301570892334,
+          "elapsed_train_s": 54.28693029994611
+        },
+        {
+          "step": 150,
+          "train_loss": 2.2623226642608643,
+          "val_loss": 2.2921566665172577,
+          "elapsed_train_s": 67.63781699995161
+        }
+      ]
+    }
+  }
+}

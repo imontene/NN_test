@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="355" viewBox="0 0 880 355" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background:#ffffff;">
+<rect width="880" height="355" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#111827">Mini-Transformer (Don Quijote) — Equivalencia Matemática: Validation Loss</text>
+<text x="24" y="50" font-size="11.5" fill="#6b7280">Las cuatro curvas de pérdida de validación se superponen exactamente desde ~4.19 hasta ~2.29</text>
+<rect x="70" y="88" width="760" height="200" fill="#f9fafb" stroke="#d1d5db"/>
+<line x1="70" y1="288.0" x2="830" y2="288.0" stroke="#e5e7eb"/>
+<text x="62" y="292.0" text-anchor="end" font-size="11" fill="#6b7280">2.04</text>
+<line x1="70" y1="238.0" x2="830" y2="238.0" stroke="#e5e7eb"/>
+<text x="62" y="242.0" text-anchor="end" font-size="11" fill="#6b7280">2.63</text>
+<line x1="70" y1="188.0" x2="830" y2="188.0" stroke="#e5e7eb"/>
+<text x="62" y="192.0" text-anchor="end" font-size="11" fill="#6b7280">3.22</text>
+<line x1="70" y1="138.0" x2="830" y2="138.0" stroke="#e5e7eb"/>
+<text x="62" y="142.0" text-anchor="end" font-size="11" fill="#6b7280">3.80</text>
+<line x1="70" y1="88.0" x2="830" y2="88.0" stroke="#e5e7eb"/>
+<text x="62" y="92.0" text-anchor="end" font-size="11" fill="#6b7280">4.39</text>
+<text x="70.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">0</text>
+<text x="222.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">30</text>
+<text x="374.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">60</text>
+<text x="526.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">90</text>
+<text x="678.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">120</text>
+<text x="830.0" y="306" text-anchor="middle" font-size="11" fill="#6b7280">150</text>
+<text x="450.0" y="326" text-anchor="middle" font-size="12" fill="#4b5563">Paso de entrenamiento (AdamW)</text>
+<polyline fill="none" stroke="#3776AB" stroke-width="2.5" points="70.0,105.0 222.0,251.6 374.0,260.0 526.0,263.5 678.0,265.8 830.0,266.7"/>
+<polyline fill="none" stroke="#00599C" stroke-width="2.5" stroke-dasharray="8,4" points="70.0,105.0 222.0,251.6 374.0,260.0 526.0,263.5 678.0,265.8 830.0,266.7"/>
+<polyline fill="none" stroke="#CE422B" stroke-width="2.5" stroke-dasharray="3,4" points="70.0,105.0 222.0,251.6 374.0,260.0 526.0,263.5 678.0,265.8 830.0,266.7"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="5,3" points="70.0,105.0 222.0,251.6 374.0,260.0 526.0,263.5 678.0,265.8 830.0,266.7"/>
+<line x1="640" y1="110" x2="664" y2="110" stroke="#3776AB" stroke-width="2.5"/>
+<text x="670" y="114" font-size="11.5" fill="#374151">Python (NumPy)</text>
+<line x1="640" y1="128" x2="664" y2="128" stroke="#00599C" stroke-width="2.5" stroke-dasharray="8,4"/>
+<text x="670" y="132" font-size="11.5" fill="#374151">C++17</text>
+<line x1="640" y1="146" x2="664" y2="146" stroke="#CE422B" stroke-width="2.5" stroke-dasharray="3,4"/>
+<text x="670" y="150" font-size="11.5" fill="#374151">Rust</text>
+<line x1="640" y1="164" x2="664" y2="164" stroke="#059669" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="670" y="168" font-size="11.5" fill="#374151">ASM x86-64 SSE</text>
+</svg>

@@ -20,6 +20,6 @@ NN_test/
 |---|---|---|---|---|---|---|
 | 01 | Base | [MNIST MLP Benchmark](experiments/01_mnist_benchmark/README.md) | MLP (`784→128→64→10`), GEMM denso | Python, C++17, Rust, ASM x86-64 SSE | Completado | [Ver informe](experiments/01_mnist_benchmark/REPORT.md) |
 | 02 | Fase 1 | [Fashion-MNIST CNN](experiments/02_fashion_mnist_cnn/README.md) | CNN (`Conv 5×5 → Pool → Conv 3×3 → Pool → FC`), `im2col`/`col2im` + `MaxPool2D` | Python, C++17, Rust, ASM x86-64 SSE | Completado | [Ver informe](experiments/02_fashion_mnist_cnn/REPORT.md) |
-| 03 | Fase 2 | Mini-Transformer de caracteres | `Embedding → 2×(LayerNorm + Multi-Head Attention + GELU MLP)`, generación autoregresiva | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
+| 03 | Fase 2 | [Mini-Transformer de caracteres](experiments/03_char_transformer/README.md) | `Embedding → 2×(LayerNorm + Multi-Head Attention + GELU MLP)`, generación autoregresiva | Python, C++17, Rust, ASM x86-64 SSE | Completado | [Ver informe](experiments/03_char_transformer/REPORT.md) |
 | 04 | Fase 3 | GRU en Series Temporales | `GRU(64) → Dense(1)` con BPTT secuencial paso a paso | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
 | 05 | Fase 4 | Autoencoder Denoising | `784→128→32→128→784` (MSE), reconstrucción visual sin supervisión | Python, C++17, Rust, ASM x86-64 SSE | Planificado | — |
