@@ -149,17 +149,17 @@ ALL DENOISING AUTOENCODER ASM SSE KERNEL TESTS PASSED!
 
 Con la Fase 4 completada, el repositorio **NN_test** cubre las **5 familias fundamentales de redes neuronales** implementadas 100% desde cero en **Python (NumPy)**, **C++17**, **Rust seguro** y **ASM x86-64 SSE**:
 
-| Exp. | Fase | Arquitectura y Tarea | Parámetros | Ganador Entrenamiento | Ganador Inferencia (`B=1`) | Métrica Lograda |
+| Exp. | Fase | Arquitectura y Tarea | Parámetros | Ganador Entrenamiento | Ganador Inferencia (`B=1` / 10k) | Métrica Lograda |
 |---|---|---|---:|---|---|---|
-| **01** | Base | **MNIST MLP** (`784→128→64→10`, clasificación) | 109,386 | **ASM SSE 2T** (`55.4 s`) | — | **97.33%** test acc |
-| **02** | Fase 1 | **Fashion-MNIST CNN** (`Conv 5×5 + Conv 3×3 + MaxPool`) | 31,562 | **ASM SSE 2T** (`146.3 s`, 2.68× vs Py) | — | **89.03%** test acc |
-| **03** | Fase 2 | **Mini-Transformer** (*Don Quijote*, 2 capas, 4 cabezas) | 110,912 | **ASM SSE 2T** (`158.9 s`, 2.74× vs Py) | **Rust 1T** (`513 tok/s`, **21.4×**) | Val loss **1.83** (texto coherente) |
-| **04** | Fase 3 | **GRU + BPTT** (Mackey-Glass caótico, $T=48$, $+6$) | 12,737 | **Python 1T** (`63.4 s`) / **ASM 2T** ép. estables (`11.9 s/ép.`) | **ASM SSE** (`45,601 pasos/s`, **4.35×**) | **RMSE 0.0315** ($R^2 = 0.9990$) |
-| **05** | Fase 4 | **Autoencoder Denoising** (`784→128→32→128→784`, MSE) | 209,968 | **ASM SSE 2T** (`94.0 s`, 1.16× vs Py) | **ASM SSE** (`4,778 img/s`, **3.16×**) | **PSNR 17.17 dB** (+5.52 dB) |
+| **01** | Base | **MNIST MLP** (`784→128→64→10`, clasificación) | 109,386 | **ASM SSE 2T** (`55.40 s`) | **ASM SSE 2T** (`380.4 ms` / 10k, 2.38×) | **97.40%–97.69%** test acc |
+| **02** | Fase 1 | **Fashion-MNIST CNN** (`Conv 5×5 + Conv 3×3 + MaxPool`) | 27,690 | **ASM SSE 2T** (`58.02 s`, 1.82× vs Py 2T) | **ASM SSE 2T** (`2,213 ms` / 10k, 3.46×) | **83.50%–84.59%** test acc (3 ép.) |
+| **03** | Fase 2 | **Mini-Transformer** (*Don Quijote*, 2 capas, 4 cabezas) | 112,577 | **ASM SSE 2T** (`39.49 s`, 1.71× vs Py 2T) | **Rust 1T** (`87.4 tok/s`, 1.31× vs Py 2T) | Val loss **2.2921** (256 chars idénticos) |
+| **04** | Fase 3 | **GRU + BPTT** (Mackey-Glass caótico, $T=48$, $+6$) | 12,737 | **Python 1T** (`63.35 s`) / **ASM 2T** ép. estables (`11.89 s/ép.`) | **ASM SSE** (`45,601 pasos/s`, **4.35×**) | Mejor **RMSE 0.0315** ($R^2 = 0.9990$) |
+| **05** | Fase 4 | **Autoencoder Denoising** (`784→128→32→128→784`, MSE) | 209,968 | **ASM SSE 2T** (`94.03 s`, 1.16× vs Py 2T) | **ASM SSE** (`4,778 img/s`, **3.16×**) | **PSNR 17.17 dB** (+5.52 dB) |
 
 ### Conclusión Global del Repositorio
-- **ASM x86-64 SSE** demostró ser totalmente viable en arquitectura moderna (GNU Assembler + pequeño arnés C11 + pruebas unitarias), ganando **4 de 5** benchmarks de entrenamiento en 2 hilos y **2 de 3** benchmarks de inferencia en tiempo real (`batch = 1`), siempre con equivalencia numérica de 4–5 dígitos frente a Python, C++17 y Rust.
-- **Python (NumPy/OpenBLAS)** brilla cuando el trabajo se concentra en GEMMs grandes y ufuncs vectorizados (`exp`/`tanh`) con lotes amplios (Fases 0, 3 y 4 en 1T), pero pierde **entre 3× y 21×** en inferencia en tiempo real (`batch = 1`) o manipulación intensiva de tensores 4D (Fase 1).
+- **ASM x86-64 SSE** demostró ser totalmente viable en arquitectura moderna (GNU Assembler + pequeño arnés C11 + pruebas unitarias), ganando **4 de 5** benchmarks de entrenamiento en 2 hilos (y siendo el más rápido por época en régimen estable en el 5.º) y **4 de 5** benchmarks de inferencia, siempre con equivalencia numérica verificada frente a Python, C++17 y Rust.
+- **Python (NumPy/OpenBLAS)** brilla cuando el trabajo se concentra en GEMMs grandes y ufuncs vectorizados (`exp`/`tanh`) con lotes amplios en 1 hilo, pero pierde **entre 2.4× y 4.35×** en inferencia en tiempo real (`batch = 1`) o manipulación intensiva de tensores 4D (Fase 1).
 - **C++17 y Rust (`#![forbid(unsafe_code)]`)** entregan rendimiento cercano al ensamblador en inferencia `batch = 1` y excelente portabilidad sin dependencias externas, demostrando además la importancia crítica de elegir la granularidad de paralelización y *thread pools* persistentes en cargas secuenciales.
 
 Todos los datos brutos del experimento se encuentran en [`results/benchmark_results.json`](results/benchmark_results.json).

@@ -168,10 +168,10 @@ En cuanto desaparece el lote (`batch = 1`), la ventaja de NumPy se invierte comp
 
 | Experimento | Patrón Computacional Dominante | Ganador Entrenamiento | Ganador Inferencia / Generación | Hallazgo Principal |
 |---|---|---|---|---|
-| **01. MNIST MLP** | GEMM denso grande (`B=64, 784×128`) | **ASM SSE 2T** (`55.4 s`) | — | OpenBLAS iguala a C++ 1T; ASM SSE2 + `OMP_WAIT_POLICY=PASSIVE` lidera 1T y 2T. |
-| **02. Fashion-MNIST CNN** | Conv2D (`im2col`/`col2im`) + MaxPool 4D | **ASM SSE 2T** (`146.3 s`, 2.68× vs Py) | — | El movimiento de tensores 4D penaliza a Python; Rust (`1.74×`) y ASM (`1.63×`) escalan bien en 2T. |
-| **03. Don Quijote Transformer** | Atención causal + Softmax + LayerNorm + AdamW | **ASM SSE 2T** (`158.9 s`, 2.74× vs Py) | **Rust 1T** (`513 tok/s`, **21.4×** vs Py) | El código nativo domina tanto entrenamiento como generación autoregresiva token a token. |
-| **04. Mackey-Glass GRU** | BPTT secuencial (48 pasos) + 59M `exp`/`tanh` | **Python 1T** total (`63.4 s`) / **ASM 2T** régimen estable (`11.89 s/ép.`) | **ASM SSE** (`45,601 pasos/s`, **4.35×** vs Py) | Ufuncs SIMD de NumPy brillan con `B=32`; `CreateThread` penaliza grano fino (`Rust 2T`); nativo arrasa en streaming `batch=1`. |
+| **01. MNIST MLP** | GEMM denso grande (`B=64, 784×128`) | **ASM SSE 2T** (`55.40 s`) | **ASM SSE 2T** (`380.4 ms` / 10k) | ASM SSE2 + `OMP_WAIT_POLICY=PASSIVE` vence 2.47×–3.14× a OpenBLAS y ~867× a Python puro. |
+| **02. Fashion-MNIST CNN** | Conv2D (`im2col`/`col2im`) + MaxPool 4D | **ASM SSE 2T** (`58.02 s`, 1.82× vs Py 2T) | **ASM SSE 2T** (`2,213 ms` / 10k, 3.46×) | En inferencia CNN, C++, Rust y ASM vencen todos a Python/NumPy. |
+| **03. Don Quijote Transformer** | Atención causal + Softmax + LayerNorm + AdamW | **ASM SSE 2T** (`39.49 s`, 1.71× vs Py 2T) | **Rust 1T** (`87.4 tok/s`, 1.31× vs Py 2T) | Los 3 nativos vencen a Python en 2T (`1.84×` ASM) y generan los mismos 256 caracteres exactos. |
+| **04. Mackey-Glass GRU** | BPTT secuencial (48 pasos) + 59M `exp`/`tanh` | **Python 1T** total (`63.35 s`) / **ASM 2T** régimen estable (`11.89 s/ép.`) | **ASM SSE** (`45,601 pasos/s`, **4.35×** vs Py 2T) | Ufuncs SIMD de NumPy brillan con `B=32`; `CreateThread` penaliza grano fino (`Rust 2T`); nativo arrasa en streaming `batch=1`. |
 
 ---
 
