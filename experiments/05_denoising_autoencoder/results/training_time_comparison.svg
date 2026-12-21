@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="496" viewBox="0 0 880 496" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background:#ffffff;">
+<rect width="880" height="496" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<text x="24" y="34" font-size="18" font-weight="700" fill="#111827">Autoencoder Denoising (Fashion-MNIST): Tiempo de Entrenamiento (8 épocas, 160,000 imgs)</text>
+<text x="24" y="54" font-size="12" fill="#6b7280">Menor es mejor · 784→128→32→128→784 (209,968 params), B=64, MSE + AdamW · PSNR final: 17.14–17.17 dB</text>
+<text x="24" y="84" font-size="14" font-weight="700" fill="#1f2937">1 hilo (Single-Thread)</text>
+<text x="173" y="114" text-anchor="end" font-size="13" fill="#374151">ASM x86-64 SSE</text>
+<rect x="185" y="96" width="308.9" height="25" rx="5" fill="#059669" opacity="0.92"/>
+<text x="501.9" y="114" font-size="12.5" font-weight="600" fill="#111827">111.13s (más rápido)</text>
+<text x="173" y="152" text-anchor="end" font-size="13" fill="#374151">C++17 (-O3)</text>
+<rect x="185" y="134" width="406.2" height="25" rx="5" fill="#00599C" opacity="0.92"/>
+<text x="599.2" y="152" font-size="12.5" font-weight="600" fill="#111827">146.16s (1.32x)</text>
+<text x="173" y="190" text-anchor="end" font-size="13" fill="#374151">Rust (--release)</text>
+<rect x="185" y="172" width="391.2" height="25" rx="5" fill="#CE422B" opacity="0.92"/>
+<text x="584.2" y="190" font-size="12.5" font-weight="600" fill="#111827">140.75s (1.27x)</text>
+<text x="173" y="228" text-anchor="end" font-size="13" fill="#374151">Python (NumPy)</text>
+<rect x="185" y="210" width="311.9" height="25" rx="5" fill="#3776AB" opacity="0.92"/>
+<text x="504.9" y="228" font-size="12.5" font-weight="600" fill="#111827">112.23s (1.01x)</text>
+<line x1="24" y1="274" x2="856" y2="274" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="24" y="296" font-size="14" font-weight="700" fill="#1f2937">2 hilos (Multi-Thread — 2 núcleos)</text>
+<text x="173" y="326" text-anchor="end" font-size="13" fill="#374151">ASM SSE (OpenMP)</text>
+<rect x="185" y="308" width="261.3" height="25" rx="5" fill="#059669" opacity="0.92"/>
+<text x="454.3" y="326" font-size="12.5" font-weight="600" fill="#111827">94.03s (más rápido)</text>
+<text x="173" y="364" text-anchor="end" font-size="13" fill="#374151">C++17 (OpenMP)</text>
+<rect x="185" y="346" width="416.0" height="25" rx="5" fill="#00599C" opacity="0.92"/>
+<text x="609.0" y="364" font-size="12.5" font-weight="600" fill="#111827">149.68s (1.59x)</text>
+<text x="173" y="402" text-anchor="end" font-size="13" fill="#374151">Rust (std::thread)</text>
+<rect x="185" y="384" width="381.1" height="25" rx="5" fill="#CE422B" opacity="0.92"/>
+<text x="574.1" y="402" font-size="12.5" font-weight="600" fill="#111827">137.12s (1.46x)</text>
+<text x="173" y="440" text-anchor="end" font-size="13" fill="#374151">Python (NumPy)</text>
+<rect x="185" y="422" width="303.7" height="25" rx="5" fill="#3776AB" opacity="0.92"/>
+<text x="496.7" y="440" font-size="12.5" font-weight="600" fill="#111827">109.26s (1.16x)</text>
+</svg>

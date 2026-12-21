@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="396" viewBox="0 0 880 396" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background:#ffffff;">
+<rect width="880" height="396" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<text x="24" y="34" font-size="18" font-weight="700" fill="#111827">Inferencia Denoising en Tiempo Real (batch=1): Imágenes / Segundo</text>
+<text x="24" y="54" font-size="12" fill="#6b7280">Mayor es mejor · Reconstrucción 1 a 1 de 1,000 imágenes ruidosas 28×28 (sin amortización por lote)</text>
+<text x="183" y="96" text-anchor="end" font-size="13" fill="#374151">ASM x86-64 SSE (1T)</text>
+<rect x="195" y="78" width="378.9" height="24" rx="5" fill="#059669" opacity="0.92"/>
+<text x="581.9" y="96" font-size="12.5" font-weight="600" fill="#111827">4,778 img/s (3.2x)</text>
+<text x="183" y="134" text-anchor="end" font-size="13" fill="#374151">ASM SSE OpenMP (2T)</text>
+<rect x="195" y="116" width="377.4" height="24" rx="5" fill="#10B981" opacity="0.92"/>
+<text x="580.4" y="134" font-size="12.5" font-weight="600" fill="#111827">4,760 img/s (3.2x)</text>
+<text x="183" y="172" text-anchor="end" font-size="13" fill="#374151">C++17 (1T)</text>
+<rect x="195" y="154" width="354.9" height="24" rx="5" fill="#00599C" opacity="0.92"/>
+<text x="557.9" y="172" font-size="12.5" font-weight="600" fill="#111827">4,475 img/s (3.0x)</text>
+<text x="183" y="210" text-anchor="end" font-size="13" fill="#374151">Rust std::thread (2T)</text>
+<rect x="195" y="192" width="318.9" height="24" rx="5" fill="#F97316" opacity="0.92"/>
+<text x="521.9" y="210" font-size="12.5" font-weight="600" fill="#111827">4,021 img/s (2.7x)</text>
+<text x="183" y="248" text-anchor="end" font-size="13" fill="#374151">Rust (1T)</text>
+<rect x="195" y="230" width="303.8" height="24" rx="5" fill="#CE422B" opacity="0.92"/>
+<text x="506.8" y="248" font-size="12.5" font-weight="600" fill="#111827">3,831 img/s (2.5x)</text>
+<text x="183" y="286" text-anchor="end" font-size="13" fill="#374151">C++17 OpenMP (2T)</text>
+<rect x="195" y="268" width="288.0" height="24" rx="5" fill="#0EA5E9" opacity="0.92"/>
+<text x="491.0" y="286" font-size="12.5" font-weight="600" fill="#111827">3,632 img/s (2.4x)</text>
+<text x="183" y="324" text-anchor="end" font-size="13" fill="#374151">Python (NumPy, 1T)</text>
+<rect x="195" y="306" width="168.7" height="24" rx="5" fill="#3776AB" opacity="0.92"/>
+<text x="371.7" y="324" font-size="12.5" font-weight="600" fill="#111827">2,128 img/s (1.4x)</text>
+<text x="183" y="362" text-anchor="end" font-size="13" fill="#374151">Python (NumPy, 2T)</text>
+<rect x="195" y="344" width="119.8" height="24" rx="5" fill="#60A5FA" opacity="0.92"/>
+<text x="322.8" y="362" font-size="12.5" font-weight="600" fill="#111827">1,511 img/s (1.0x)</text>
+</svg>
